@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# Temporary / generated outputs
+outputs/*.mp4
+!outputs/sample_dark_enhanced.mp4
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
